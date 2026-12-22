@@ -6,15 +6,19 @@
   <title>손도우리 시연 영상 | 전남 고령 농어민을 위한 AI 전화 비서</title>
   <meta name="description" content="영암군 미암면의 가상 벼 침수 사례로 전화 상담부터 신고서 초안 작성, 담당자 검토까지 60초 동안 보여 드립니다.">
   <meta name="theme-color" content="#12261f">
+  <link rel="preload" href="fonts/KCCMurukmuruk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Freesentation-5Medium.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    @font-face{font-family:"KCCMurukmuruk";src:url("fonts/KCCMurukmuruk.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+    @font-face{font-family:"Freesentation";src:url("fonts/Freesentation-5Medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
     *{box-sizing:border-box}
-    body{margin:0;background:#12261f;color:#fbfaf4;font-family:system-ui,"Malgun Gothic",sans-serif;min-height:100vh;min-height:100svh;display:grid;place-items:center}
+    body{margin:0;background:#12261f;color:#fbfaf4;font-family:"Freesentation","Malgun Gothic",sans-serif;font-weight:500;min-height:100vh;min-height:100svh;display:grid;place-items:center}
     main{width:min(1120px,92vw,calc((100svh - 156px)*16/9));min-width:min(92vw,560px);margin:20px auto}
     header,footer{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:7px 16px}
-    h1{font-family:"Noto Serif KR",Batang,serif;font-size:clamp(24px,3vw,34px);letter-spacing:-.05em;line-height:1.35;margin:0}
-    header span{font-size:15px;color:#f4d595}
+    h1{font-family:"KCCMurukmuruk","Freesentation",sans-serif;font-weight:400;font-size:clamp(30px,3.4vw,40px);letter-spacing:-.015em;line-height:1.2;margin:0}
+    header span{font-size:16px;color:#f4d595}
     video{width:100%;display:block;background:#000;aspect-ratio:16/9;margin:16px 0;border-radius:5px}
-    footer{color:#c4d6cc;font-size:14px;line-height:1.65;word-break:keep-all}
+    footer{color:#c4d6cc;font-size:15px;line-height:1.55;word-break:keep-all}
     a{color:#f4d595;text-underline-offset:4px}
     @media (orientation:landscape) and (max-height:540px){
       main{margin:0;width:100%;max-width:none;min-width:0}
